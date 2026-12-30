@@ -1,18 +1,18 @@
 package com.example.counter;
 
 public class HitCounter {
-    private int count;
+    private int hits;
 
     /** Adds one hit. Called from many threads at once. */
     public void hit() {
-        count++;
+        hits++;
     }
 
     public int get() {
-        return count;
+        return hits;
     }
 
     public void reset() {
-        count = 0;
+        hits = 0;
     }
 }
