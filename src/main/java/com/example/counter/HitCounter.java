@@ -12,7 +12,8 @@ public class HitCounter {
         return count;
     }
 
-    public void reset() {
+    public void reset()
+    {
         count = 0;
     }
 }
