@@ -4,15 +4,15 @@ public class HitCounter {
     private int count;
 
     /** Adds one hit. Called from many threads at once. */
-    public void hit() {
+    public synchronized void hit() {
         count++;
     }
 
-    public int get() {
+    public synchronized int get() {
         return count;
     }
 
     public void reset() {
-        count = 0;
+        count = 1;
     }
 }
